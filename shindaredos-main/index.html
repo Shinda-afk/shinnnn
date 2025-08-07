@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tentang Saya - Shinda Redo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <style>
+    
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #1e293b, #0f172a);
+      color: #e5e7eb;
+      overflow-x: hidden;
+      animation: fadeIn 0.8s ease-in-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    header {
+      background: linear-gradient(to right, #334155, #1e293b);
+      color: #ffffff;
+      text-align: center;
+      padding: 50px 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      animation: fadeInUp 1s ease-out;
+    }
+
+    nav {
+      background-color: #111827;
+      animation: fadeInUp 1s ease-out;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav li a {
+      display: block;
+      padding: 14px 22px;
+      color: #f3f4f6;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    nav li a:hover {
+      background-color: #374151;
+      border-radius: 6px;
+    }
+
+    .content {
+      padding: 60px 20px 40px;
+      text-align: center;
+      background: rgba(30, 41, 59, 0.9);
+      animation: fadeInUp 1.2s ease-out;
+    }
+
+    .content h2 {
+      font-size: 32px;
+      color: #93c5fd;
+      margin-bottom: 10px;
+    }
+
+    .content h3 {
+      font-size: 20px;
+      margin-top: 30px;
+      color: #e5e7eb;
+    }
+
+    .content img {
+      border-radius: 12px;
+      margin-top: 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .content img:hover {
+      transform: scale(1.05);
+    }
+
+    .gallery-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-bottom: 40px;
+      animation: fadeInUp 1.3s ease-out;
+    }
+
+    .gallery-item {
+      text-align: center;
+      max-width: 240px;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item img:hover {
+      transform: scale(1.05);
+    }
+
+    .widgets {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 50px 20px;
+      background-color: #1f2937;
+      animation: fadeInUp 1.4s ease-out;
+    }
+
+    .widget {
+      background-color: #2d3748;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+      text-align: center;
+      font-size: 14px;
+      color: #e5e7eb;
+      flex: 1 1 250px;
+      max-width: 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .widget:hover {
+      transform: translateY(-4px);
+    }
+
+    .widget h3 {
+      color: #60a5fa;
+      margin-bottom: 10px;
+    }
+
+    .widget a {
+      color: #3b82f6;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .widget a:hover {
+      color: #93c5fd;
+    }
+
+    footer {
+      background-color: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+      animation: fadeInUp 1.5s ease-out;
+    }
+
+    @media (max-width: 768px) {
+      .gallery-row {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Welcome Everyone!:)</h1>
+  <p>Selamat datang di tempat kecil milik saya di dunia maya🙋🏻‍♂️.</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="beranda.html">Beranda</a></li>
+    <li><a href="profil.html">Profil</a></li>
+    <li><a href="kontak.html">Kontak</a></li>
+  </ul>
+</nav>
+
+<section class="content">
+  <h2>Shinda Redo</h2>
+  <p>Welcome to my personal site 🎧</p>
+  <img src="JDES8212[1].JPG" alt="Foto saya" style="max-width: 100px;" />
+
+  <div style="margin-top: 40px;">
+    <h3>Currently Listening To 🎶 <br>ini lagu bagus banget rek</h3>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/1fDFHXcykq4iw8Gg7s5hG9?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+</section>
+
+
+ <section class="content">
+  <h2>Galeri Kenangan</h2>
+
+  <!-- Baris Pertama (2 foto) -->
+  <div class="gallery-row">
+    <div class="gallery-item">
+      <h3>Love Myself</h3>
+      <img src="TKIH7428[1].JPG" alt="Love Myself">
+    </div>
+    <div class="gallery-item">
+      <h3>Final Fit</h3>
+      <img src="87507800-4dd8-497c-8653-5dd6ad3d9890.jpg" alt="Final Fit">
+    </div>
+  </div>
+
+  <!-- Baris Kedua (3 foto) -->
+  <div class="gallery-row">
+    <div class="gallery-item">
+      <h3>?</h3>
+      <img src="download (2).jpeg" alt="Memandang">
+    </div>
+    <div class="gallery-item">
+      <h3>Singgalang 2877mdpl</h3>
+      <img src="IMG_2500[1].JPG" alt="Singgalang">
+    </div>
+    <div class="gallery-item">
+      <h3>Musik</h3>
+      <img src="123.jpeg" alt="Musik Mengalun">
+    </div>
+  </div>
+
+  <!-- Baris Ketiga (1 foto tengah) -->
+  <div class="gallery-row">
+    <div class="gallery-item">
+      <h3>Talang 2587mdpl</h3>
+      <img src="IMG_1234[1].JPG" alt="Talang">
+    </div>
+  </div>
+</section>
+
+
+<section class="widgets">
+  <div class="widget">
+    <h3>Kontak</h3>
+    <p>Email: sindapyk@gmail.com<br>Telp: 085668522714</p>
+  </div>
+  <div class="widget">
+    <h3>Klik Aja</h3>
+    <a href="https://www.youtube.com/" target="_blank">Youtube</a>
+  </div>
+  <div class="widget">
+    <h3>Siapa Aku</h3>
+    <p>Shinda Redo<br>Student<br>Padang State Polytechnic</p>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 | Shinda Redo
+</footer>
+
+</body>
+</html>

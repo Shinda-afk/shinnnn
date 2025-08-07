@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile - Shinda Redo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0f172a;
+      color: #e5e7eb;
+      overflow-x: hidden;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 36px;
+      color: #60a5fa;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 24px;
+      margin-top: 15px;
+      color: #f3f4f6;
+    }
+
+    p {
+      font-size: 16px;
+      margin-top: 5px;
+      color: #9ca3af;
+    }
+
+    .profile-pic {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #60a5fa;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+      margin-top: 30px;
+    }
+
+    .section {
+      margin: 50px auto;
+      max-width: 850px;
+      padding: 0 15px;
+      text-align: justify;
+      line-height: 1.8;
+    }
+
+    .section h3 {
+      font-size: 22px;
+      color: #60a5fa;
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      color: #60a5fa;
+      font-weight: bold;
+    }
+
+    .image-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 40px;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .image-gallery img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .image-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .buttons {
+      margin-top: 40px;
+    }
+
+    .btn {
+      background-color: #60a5fa;
+      color: white;
+      padding: 12px 22px;
+      font-size: 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin: 10px;
+      display: inline-block;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #3b82f6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #94a3b8;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 28px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+
+      .section {
+        font-size: 14px;
+      }
+
+      .image-gallery {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .image-gallery img {
+        height: 120px;
+      }
+
+      .btn {
+        font-size: 14px;
+        padding: 10px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My Profile</h1>
+  <img src="Home - Palestra _ Juliana Goes.jpeg" alt="Shinda's Photo" class="profile-pic" />
+  <h2>Shinda Redo</h2>
+  <p>Student | 19 Years Old | Male</p>
+
+  <div class="section">
+    <h3>About Me</h3>
+    <p>
+      Hi! I am <span class="highlight">Shinda Redo</span>, a 19-year-old student with a deep love for
+      <span class="highlight">nature and adventure</span>. I enjoy hiking, exploring new places, and breathing in the fresh
+      mountain or forest air. Nature gives me peace and clarity.
+    </p>
+    <p>
+      I believe life isn’t just about routines. It’s about <span class="highlight">finding meaning and joy</span> in each journey.
+      That’s why I seek new experiences that help me grow, open my mind, and bring happiness.
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>My Interests</h3>
+    <p>
+      Apart from nature, I’m interested in technology, music, and art. I love learning how systems work and exploring how creativity and tech can blend together. Music is my therapy, and sketching helps me express what words can’t.
+    </p>
+  </div>
+
+  <div class="image-gallery">
+    <img src="download (1).jpeg" alt="Mountain">
+    <img src="download.jpeg" alt="Nature">
+    <img src="YEFJ5196[1].JPG" alt="Sketch">
+    <img src="I Wanna Be Yours - Artic Monkeys.jpeg" alt="Forest">
+    <img src="Soulmate sketch.jpeg" alt="Sketch">
+    <img src="alam☘️.jpg" alt="Sketch">
+
+  </div>
+
+  <div class="section">
+    <h3>Favorite Quotes</h3>
+    <p>
+      “Not all those who wander are lost.” – J.R.R. Tolkien<br/>
+      “Life begins at the end of your comfort zone.” – Neale Donald Walsch
+    </p>
+  </div>
+
+  <div class="buttons">
+    <a href="beranda.html" class="btn">Back to Beranda</a>
+    <a href="kontak.html" class="btn">Contact Me</a>
+  </div>
+
+  <footer>
+    &copy; 2025 - Shinda Redo's Profile Page
+  </footer>
+
+</body>
+</html>
